@@ -219,6 +219,15 @@ export default function HomeClient() {
                   </a>
 
                   <a
+                    href="https://one.lazzor.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-6 py-3 bg-transparent hover:bg-white/5 border border-white/20 hover:border-white/40 text-neutral-200 text-[13px] font-medium rounded-full transition-colors cursor-pointer"
+                  >
+                    {t("navOneApi")}
+                  </a>
+
+                  <a
                     href="https://colasola.com"
                     target="_blank"
                     rel="noopener noreferrer"

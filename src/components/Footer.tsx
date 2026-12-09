@@ -55,6 +55,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="https://one.lazzor.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                  {t("navOneApi")}
+                </a>
+              </li>
+              <li>
                 <a href="https://colasola.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
                   {t("navSolarSystem")}
                 </a>

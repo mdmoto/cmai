@@ -36,6 +36,7 @@ export default function Navbar({ onOpenSandbox, onPreheat }: NavbarProps) {
     { label: t("navHome"), href: "/", external: false },
     { label: t("navExploreWorkspace"), href: "/workspace", external: false },
     { label: t("navCloudDesk"), href: "https://cloud.lazzor.com", external: true },
+    { label: t("navOneApi"), href: "https://one.lazzor.com", external: true },
     { label: t("navAiSandbox"), href: "https://ai.lazzor.com", external: true, isSandbox: true },
     { label: t("navSolarSystem"), href: "https://colasola.com", external: true },
   ];
